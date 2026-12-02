@@ -37,32 +37,32 @@
 <text x="42" y="132" class="n rise" font-size="52" letter-spacing="2" fill="#ece6d8">531</text>
 <text x="150.1" y="132" class="n rise" font-size="52" letter-spacing="2" fill="#5d5a55" style="animation-delay:.1s">CONTRIBUTIONS</text>
 <line x1="44" y1="353" x2="724" y2="353" stroke="#2a2b33" stroke-width="2"/>
-<rect x="54.8" y="346.8" width="35.1" height="5.2" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.30s"/>
-<text x="72.3" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">DEC</text>
-<rect x="111.4" y="313.7" width="35.1" height="38.3" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.36s"/>
-<text x="129.0" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">JAN</text>
-<rect x="168.1" y="344.1" width="35.1" height="7.9" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.42s"/>
-<text x="185.7" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">FEB</text>
-<rect x="224.8" y="328.9" width="35.1" height="23.1" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.48s"/>
-<text x="242.3" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">MAR</text>
-<rect x="281.4" y="350.0" width="35.1" height="2.0" rx="2" fill="#22232a" class="grow" style="animation-delay:0.54s"/>
-<text x="299.0" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">APR</text>
-<rect x="338.1" y="346.2" width="35.1" height="5.8" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.60s"/>
-<text x="355.7" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">MAY</text>
-<rect x="394.8" y="347.0" width="35.1" height="5.0" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.66s"/>
-<text x="412.3" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">JUN</text>
-<rect x="451.4" y="350.0" width="35.1" height="2.0" rx="2" fill="#22232a" class="grow" style="animation-delay:0.72s"/>
-<text x="469.0" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">JUL</text>
-<rect x="508.1" y="347.0" width="35.1" height="5.0" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.78s"/>
-<text x="525.7" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">AUG</text>
-<rect x="564.8" y="342.0" width="35.1" height="10.0" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.84s"/>
-<text x="582.3" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">SEP</text>
-<rect x="621.4" y="317.9" width="35.1" height="34.1" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.90s"/>
-<text x="639.0" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">OCT</text>
-<rect x="678.1" y="202.0" width="35.1" height="150.0" rx="2" fill="#ff8a1f" filter="url(#glow)" class="grow" style="animation-delay:0.96s"/>
-<text x="695.7" y="190.0" class="mb fade" font-size="13" fill="#ff8a1f" text-anchor="middle" style="animation-delay:1.36s">286</text>
-<text x="695.7" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">NOV</text>
-<g class="rise" style="animation-delay:0.40s"><text x="775" y="142" class="n" font-size="44" letter-spacing="1" fill="#ff8a1f">1<tspan dx="10" fill="#5d5a55">/ 19</tspan></text><text x="775" y="170" class="s" font-size="15" fill="#9c978c">night streak now, and the longest</text></g>
+<rect x="54.8" y="313.7" width="35.1" height="38.3" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.30s"/>
+<text x="72.3" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">JAN</text>
+<rect x="111.4" y="344.1" width="35.1" height="7.9" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.36s"/>
+<text x="129.0" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">FEB</text>
+<rect x="168.1" y="328.9" width="35.1" height="23.1" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.42s"/>
+<text x="185.7" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">MAR</text>
+<rect x="224.8" y="350.0" width="35.1" height="2.0" rx="2" fill="#22232a" class="grow" style="animation-delay:0.48s"/>
+<text x="242.3" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">APR</text>
+<rect x="281.4" y="346.2" width="35.1" height="5.8" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.54s"/>
+<text x="299.0" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">MAY</text>
+<rect x="338.1" y="347.0" width="35.1" height="5.0" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.60s"/>
+<text x="355.7" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">JUN</text>
+<rect x="394.8" y="350.0" width="35.1" height="2.0" rx="2" fill="#22232a" class="grow" style="animation-delay:0.66s"/>
+<text x="412.3" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">JUL</text>
+<rect x="451.4" y="347.0" width="35.1" height="5.0" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.72s"/>
+<text x="469.0" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">AUG</text>
+<rect x="508.1" y="342.0" width="35.1" height="10.0" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.78s"/>
+<text x="525.7" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">SEP</text>
+<rect x="564.8" y="317.9" width="35.1" height="34.1" rx="2" fill="#3b3c45" class="grow" style="animation-delay:0.84s"/>
+<text x="582.3" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">OCT</text>
+<rect x="621.4" y="202.0" width="35.1" height="150.0" rx="2" fill="#ff8a1f" filter="url(#glow)" class="grow" style="animation-delay:0.90s"/>
+<text x="639.0" y="190.0" class="mb fade" font-size="13" fill="#ff8a1f" text-anchor="middle" style="animation-delay:1.30s">286</text>
+<text x="639.0" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">NOV</text>
+<rect x="678.1" y="350.0" width="35.1" height="2.0" rx="2" fill="url(#stripes)" class="grow" style="animation-delay:0.96s"/>
+<text x="695.7" y="380" class="m" font-size="12.5" fill="#5d5a55" text-anchor="middle">DEC</text>
+<g class="rise" style="animation-delay:0.40s"><text x="775" y="142" class="n" font-size="44" letter-spacing="1" fill="#ff8a1f">0<tspan dx="10" fill="#5d5a55">/ 19</tspan></text><text x="775" y="170" class="s" font-size="15" fill="#9c978c">night streak now, and the longest</text></g>
 <line x1="775" y1="196" x2="1052" y2="196" stroke="#2a2b33" stroke-width="1.5" stroke-dasharray="3 5"/>
 <g class="rise" style="animation-delay:0.52s"><text x="775" y="246" class="n" font-size="44" letter-spacing="1" fill="#ece6d8">73</text><text x="775" y="274" class="s" font-size="15" fill="#9c978c">days with a contribution</text></g>
 <line x1="775" y1="300" x2="1052" y2="300" stroke="#2a2b33" stroke-width="1.5" stroke-dasharray="3 5"/>
